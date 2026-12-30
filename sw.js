@@ -1,7 +1,7 @@
 // EC225 Height Loss after Engine Failure in Hover Flight - Service Worker
 // Caches the app for full offline use after first load
 
-const CACHE_NAME = 'ec225-hover-height-loss-v1';
+const CACHE_NAME = 'ec225-hover-height-loss-v2';
 const FILES_TO_CACHE = [
   './',
   './index.html'
